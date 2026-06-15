@@ -1,0 +1,25 @@
+/Reporte
+
+¿Qué hace esta ruta?
+Esta ruta utiliza el método POST para recibir información enviada por un usuario
+En este caso, recibe un mensaje desde el cuerpo de la solicitud (req.body.mensaje) 
+y devuelve una respuesta en formato JSON indicando que el reporte fue recibido junto con el mensaje enviado
+
+
+¿Para qué podría servir en una aplicación comunitaria?
+Esta ruta podría utilizarse para que los ciudadanos envíen reportes o solicitudes a través de la aplicación
+ Por ejemplo una persona podría reportar un problema en su comunidad como una luminaria dañada acumulación 
+ de basura o un daño en una vía
+ El sistema recibiría el reporte y confirmaría que la información fue enviada correctamente
+
+Ejemplo:
+Si un usuario envía el mensaje:
+{
+  "mensaje": "Hay una alcantarilla dañada en el barrio."
+}
+
+La aplicación responderá:
+{
+  "estado": "Reporte recibido",
+  "mensaje": "Hay una alcantarilla dañada en el barrio."
+}

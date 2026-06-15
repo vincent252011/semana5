@@ -1,0 +1,12 @@
+http://localhost:3000
+Esta ruta se ejecuta cuando una persona entra a la dirección principal del servidor
+ Su función es responder con el mensaje "Servidor activo"
+  indicando que el servidor está funcionando correctamente
+
+http://localhost:3000/saludo
+Esta ruta muestra un saludo fijo. Cuando un usuario accede a /saludo
+el servidor responde con el mensaje "Hola comunidad"
+
+http://localhost:3000/mensaje/juan
+Esta ruta recibe un dato dinámico llamado nombre desde la URL. Cuando el usuario escribe un nombre después de /mensaje/
+ el servidor lo captura y genera un saludo personalizado. Por ejemplo, si se accede a /mensaje/Pablo, la respuesta será "Hola Pablo"
